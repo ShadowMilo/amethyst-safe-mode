@@ -1,0 +1,19 @@
+{
+  "id": "shadowmilo.safe-mode",
+  "name": "Safe Mode",
+  "version": "1.0.0",
+  "developer": "shadowmilo",
+  "description": "Safe Mode API, blocks leaderboard submission.",
+  "amethyst": 1,
+  "source": "https://github.com/ShadowMilo/amethyst-safe-mode",
+  "network": [],
+  "dependencies": {},
+  "settings": [
+    {
+      "key": "force-safe-mode",
+      "name": "Force Safe Mode",
+      "type": "bool",
+      "default": false
+    }
+  ]
+}
